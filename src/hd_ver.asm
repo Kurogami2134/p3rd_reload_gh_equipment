@@ -1,0 +1,21 @@
+.psp
+
+.relativeinclude on
+
+PATCH_ADD       equ 0x08B2B10C
+RELOAD_GH       equ 0x0A09304C
+BOX_CLOSE_HOOK  equ 0x0A09E550
+BOX_CLOSE_CONT  equ 0x0A09E0FC
+CURR_EQUIPMENT  equ 0x09F4FCE4
+ROOM_EQUIPMENT  equ 0x08A2FA54
+ONLINE          equ 0x08A300DC
+
+DISABLE_EQ_HOOK equ 0x0A0EC6FC
+DISABLE_EQ_CONT equ 0x0A12E6F4
+ONLINE_QUEST    equ 0x08A2FB5B
+
+.createfile "../bin/hd.bin", 0
+
+.include "main.asm"
+
+.close
